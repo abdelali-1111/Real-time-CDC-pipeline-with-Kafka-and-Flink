@@ -1,0 +1,4 @@
+ cdc-flink-jobmanager Copying C:\Users\abdoo\AppData\Local\Temp\tmpura1xd.tmp to cdc-flink-jobmanager:/tmp/flink-step4-job.sql
+ cdc-flink-jobmanager Copied C:\Users\abdoo\AppData\Local\Temp\tmpura1xd.tmp to cdc-flink-jobmanager:/tmp/flink-step4-job.sql
+service "flink-jobmanager" is not running
+service "flink-jobmanager" is not running
